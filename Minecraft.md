@@ -8,12 +8,18 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 
 ### General Commands
 * /spawn - Teleports you to the server spawn
-* /tpa {playername} - Requests a tp to a player
-* /tpahere {playername] - Request a player to tp to your position
+* /tpa _{playername}_ - Requests a tp to a player
+* /tpahere _{playername}_ - Request a player to tp to your position
 * /tpaccept - Accepts a tp request
 * /tpdeny - Denies a tp request
 * /suicide - Die
-* /home {name} - Teleports to your home
+* /home _{name}_ - Teleports to your home
 * /homes - Shows your set homes
-* /sethome {name} - Sets a home with a name
-* /removehome {name} - Removes set a home
+* /sethome _{name}_ - Sets a home with a name
+* /removehome _{name}_ - Removes set a home
+* /afk - Sets your status to AFK
+* /balance | /bal - Shows your current balance
+* /pay _{playername}_ _{amount}_ - Pay someone with your balance
+* /playtime - Shows your overall playtime in the server
+* /playtimetop - Shows top playtimes in the server
+* /warp - Opens the warp menu (Teleport locations)
