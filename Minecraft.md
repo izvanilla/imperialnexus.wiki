@@ -61,6 +61,7 @@ A brief tutorial for this can be found here : https://www.youtube.com/watch?v=2B
 * /jobs - Shows all available jobs system commands
 * /jobs join - Opens a menu for jobs system
 * /jobs leave {jobname} - Leaves a job that you are in
+* /jobs leaveall - Leaves all the jobs that you are in
 
 Our server has a jobs system, Jobs system allow you to earn cash by mining/killing/etc
 
