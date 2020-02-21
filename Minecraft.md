@@ -46,6 +46,8 @@ Installation is pretty self explanatory, If you need help contact us in our disc
 * /playtime - Shows your overall playtime in the server
 * /playtimetop - Shows top playtimes in the server
 * /warp - Opens the warp menu (Teleport locations)
+* /msg {playername} {message} - Privately messages someone
+* /reply | /r {message} - Reply to the recent private message
 
 ## Rank System
 * /ranks - Shows ranks information
