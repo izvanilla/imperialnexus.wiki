@@ -16,7 +16,12 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 5. [Jobs System](#jobs-system)
 
 ## Joining
-How to join our server?
+Our server is _cracked/offline_, This means you don't need to buy Minecraft to be able to play
+
+You can use **TLauncher** that you can download here : https://tlauncher.org/installer
+
+Installation is pretty self explanatory, If you need help contact us in our discord!
+
 ![](https://i.imgur.com/WjPGxAh.gif)
 
 ## General Commands
@@ -42,6 +47,8 @@ How to join our server?
 
 ## Rank System
 * /ranks - Shows ranks information
+
+Ranks has their own unique perks and commands!
 
 You will need to finish all the requirements before you can rank up
 
