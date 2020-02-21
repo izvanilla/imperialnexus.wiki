@@ -17,7 +17,7 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 4. [Towny System](#towny-system)
 5. [Jobs System](#jobs-system)
 6. [Shops System](#shops-system)
-
+7. [Chests & Blocks Protection](#chests--blocks-protection)
 ## Joining
 Our server is _cracked/offline_, This means you don't need to buy Minecraft to be able to play
 
@@ -88,4 +88,29 @@ You can also buy and sell stuff for cash in the server!
 
 ![](https://i.imgur.com/6eKKlU5.gif)
 
-_All rights belong to their respective owners_
+## Chests & Blocks Protection
+* /lwc - Shows all available lwc related commands
+* /cprivate - Creates a private protection
+* /cpublic - Creates a public protection
+* /cdonation - Creates a donation chest
+* /cpassword {password} - Creates a password protected protection
+* /cunlock {password} - Unlock a password protected protection
+* /cmodify {playername} - Modify existing private protection
+* /cinfo - Shows information on a protection
+* /climits - Shows the amount of protections you are allowed to use
+* /cremove - Removes a protection
+* /cremoveall - Removes all protection you own
+
+At first this will look like complicated but it is not really that complicated.
+
+When you place a chest, it will automatically be under your name and protected by you meaning no one else can open that chest.
+
+This system works on a **Chests, Furnaces, Doors ETC** (Just explore)
+
+Example Commands :
+
+'_/cmodify myfriendsname_' -> This will modify an existing protection so your friend can open a protected block.
+
+If you have questions you can always ask us in our [discord](http://discord.inex.cc/)
+
+**_All rights belong to their respective owners_**
