@@ -48,6 +48,7 @@ Installation is pretty self explanatory, If you need help contact us in our disc
 * /warp - Opens the warp menu (Teleport locations)
 * /msg {playername} {message} - Privately messages someone
 * /reply | /r {message} - Reply to the recent private message
+* /mail {playername} {message} - Send a mail to someone that is offline/online
 
 ## Rank System
 * /ranks - Shows ranks information
