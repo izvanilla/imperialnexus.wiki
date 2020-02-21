@@ -8,16 +8,25 @@ Check out our website [here](https://inex.cc)
 
 Having some troubles? join our discord by clicking [here](discord.inex.gg)
 
+### Table of Contents
+1. [Joining the Server](#joining)
+2. [General Commands](#general-commands)
+3. [Rank System](#rank-system)
+4. [Towny System](#towny-system)
+5. [Jobs System](#jobs-system)
+
+## Joining
 How to join our server?
 ![](https://i.imgur.com/WjPGxAh.gif)
 
-### General Commands
+## General Commands
 * /spawn - Teleports you to the server spawn
 * /kit - Opens kits menu
 * /tpa _{playername}_ - Requests a tp to a player
 * /tpahere _{playername}_ - Request a player to tp to your position
 * /tpaccept - Accepts a tp request
 * /tpdeny - Denies a tp request
+* /tptoggle - Prevent/Allow players to request teleportation to you
 * /suicide - Die
 * /home _{name}_ - Teleports to your home
 * /homes - Shows your set homes
@@ -29,11 +38,33 @@ How to join our server?
 * /playtime - Shows your overall playtime in the server
 * /playtimetop - Shows top playtimes in the server
 * /warp - Opens the warp menu (Teleport locations)
+* /shop - Opens the shops menu (Buy and sell items)
 
-### Rank System
+## Rank System
 * /ranks - Shows ranks information
 
 You will need to finish all the requirements before you can rank up
 
 This shows you how to check for requirements before ranking up :
 ![](https://i.imgur.com/SdM1N5j.gif)
+
+## Towny System
+
+Our server has a towny based system, This means you will need to create a town for anti-griefing
+
+A brief tutorial for this can be found here : https://www.youtube.com/watch?v=2BfaFGGjgIQ
+
+**Note :** You can only make a town when you are a _[Novice]_ rank and above
+
+## Jobs System
+
+* /jobs - Shows all available jobs system commands
+* /jobs join - Opens a menu for jobs system
+* /jobs leave {jobname} - Leaves a job that you are in
+
+Our server has a jobs system, Jobs system allow you to earn cash by mining/killing/etc
+
+You can only have 2 jobs at a time (This may vary on the rank that you have)
+
+**Note :** You will need to join a specific job to start earning cash
+
