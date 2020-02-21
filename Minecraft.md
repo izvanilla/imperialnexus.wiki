@@ -8,6 +8,7 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 
 ### General Commands
 * /spawn - Teleports you to the server spawn
+* /kit - Opens kits menu
 * /tpa _{playername}_ - Requests a tp to a player
 * /tpahere _{playername}_ - Request a player to tp to your position
 * /tpaccept - Accepts a tp request
