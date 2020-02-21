@@ -2,9 +2,14 @@
 
 _This wiki contains information/guides/tutorials for our minecraft server_
 
+_We recommend playing on fullscreen when playing in our server to avoid GUI bugs_
+
 Check out our website [here](https://inex.cc)
 
 Having some troubles? join our discord by clicking [here](discord.inex.gg)
+
+How to join our server?
+![](https://i.imgur.com/WjPGxAh.gif)
 
 ### General Commands
 * /spawn - Teleports you to the server spawn
@@ -24,3 +29,11 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 * /playtime - Shows your overall playtime in the server
 * /playtimetop - Shows top playtimes in the server
 * /warp - Opens the warp menu (Teleport locations)
+
+### Rank System
+* /ranks - Shows ranks information
+
+You will need to finish all the requirements before you can rank up
+
+This shows you how to check for requirements before ranking up :
+![](https://i.imgur.com/SdM1N5j.gif)
