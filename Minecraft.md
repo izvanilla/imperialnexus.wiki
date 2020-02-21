@@ -1,5 +1,7 @@
 # Imperial Nexus Minecraft 
 
+_**Note :** This page is still under work_
+
 _This wiki contains information/guides/tutorials for our minecraft server_
 
 _We recommend playing on fullscreen when playing in our server to avoid GUI bugs_
@@ -14,6 +16,7 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 3. [Rank System](#rank-system)
 4. [Towny System](#towny-system)
 5. [Jobs System](#jobs-system)
+6. [Shops System](#shops-system)
 
 ## Joining
 Our server is _cracked/offline_, This means you don't need to buy Minecraft to be able to play
@@ -43,7 +46,6 @@ Installation is pretty self explanatory, If you need help contact us in our disc
 * /playtime - Shows your overall playtime in the server
 * /playtimetop - Shows top playtimes in the server
 * /warp - Opens the warp menu (Teleport locations)
-* /shop - Opens the shops menu (Buy and sell items)
 
 ## Rank System
 * /ranks - Shows ranks information
@@ -76,3 +78,11 @@ You can only have 2 jobs at a time (This may vary on the rank that you have)
 
 **Note :** You will need to join a specific job to start earning cash
 
+## Shops System
+* /shop - Opens the shops menu (Buy and sell items)
+
+You can also buy and sell stuff for cash in the server!
+
+![](https://i.imgur.com/6eKKlU5.gif)
+
+_All rights belong to their respective owners_
