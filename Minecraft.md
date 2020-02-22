@@ -8,7 +8,7 @@ _We recommend playing on fullscreen when playing in our server to avoid GUI bugs
 
 Check out our website [here](https://inex.cc)
 
-Having some troubles? join our discord by clicking [here](discord.inex.gg)
+Having some troubles? join our discord by clicking [here](discord.inex.cc)
 
 ### Table of Contents
 1. [Joining the Server](#joining)
