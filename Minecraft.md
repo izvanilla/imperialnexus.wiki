@@ -63,6 +63,11 @@ This shows you how to check for requirements before ranking up :
 ![](https://i.imgur.com/SdM1N5j.gif)
 
 ## Towny System
+* /towny - Shows you all available commands for towny
+* /tc - Sets the chat to towny chat (Means your chat can only be seen by town members)
+* /ally - Sets the chat to alliance chat
+* /tn - Sets the chat to nation chat
+* /g - Sets the chat to global chat
 
 Our server has a towny based system, This means you will need to create a town for anti-griefing
 
