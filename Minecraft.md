@@ -19,6 +19,7 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 6. [Shops System](#shops-system)
 7. [Chests & Blocks Protection](#chests--blocks-protection)
 8. [Vote System](#vote-system)
+9. [Slimefun](#slimefun)
 ## Joining
 Our server is _cracked/offline_, This means you don't need to buy Minecraft to be able to play
 
@@ -127,5 +128,24 @@ Our server has a voting system which allows you to vote the server for free rewa
 Enter your minecraft name and press vote to get your rewards.
 
 You can use your vote keys in **_/warp crates_**
+
+### Slimefun
+Our server has slimefun installed.
+
+Slimefun adds Items to Minecraft without the need to install mods. Slimefun4 alone contains far over 400 new Items and Blocks. Some of these include:
+
+* Backpacks
+* Nuclear Reactors
+* A Magic Altar, Runes and Wands
+* Item Transport Systems
+* Energy Networks
+* Electric Machines
+* Programmable Androids (Mining Robots)
+* Hologram Projectors
+* Explosive Pickaxes
+* and many, many, many, many more...
+
+Slimefun guide can be found here : https://github.com/TheBusyBiscuit/Slimefun4/wiki
+
 
 **_All rights belong to their respective owners_**
