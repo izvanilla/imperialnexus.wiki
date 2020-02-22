@@ -1,1 +1,1 @@
-Welcome to the imperialnexus wiki!
+[Click Here](https://github.com/izvanilla/imperialnexus/wiki/Minecraft) for our **Minecraft Server Wiki**
