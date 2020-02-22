@@ -18,6 +18,7 @@ Having some troubles? join our discord by clicking [here](discord.inex.gg)
 5. [Jobs System](#jobs-system)
 6. [Shops System](#shops-system)
 7. [Chests & Blocks Protection](#chests--blocks-protection)
+8. [Vote System](#vote-system)
 ## Joining
 Our server is _cracked/offline_, This means you don't need to buy Minecraft to be able to play
 
@@ -84,7 +85,7 @@ You can only have 2 jobs at a time (This may vary on the rank that you have)
 ## Shops System
 * /shop - Opens the shops menu (Buy and sell items)
 
-You can also buy and sell stuff for cash in the server!
+You can buy and sell stuff for cash in the server.
 
 ![](https://i.imgur.com/6eKKlU5.gif)
 
@@ -112,5 +113,19 @@ Example Commands :
 '_/cmodify myfriendsname_' -> This will modify an existing protection so your friend can open a protected block.
 
 If you have questions you can always ask us in our [discord](http://discord.inex.cc/)
+
+### Vote System
+* /vote - Shows the vote links of the server
+* /votegui - Opens the vote menu
+
+Our server has a voting system which allows you to vote the server for free rewards.
+
+1. Vote Link #1 - [Click Here](https://minecraftservers.org/vote/574062)
+2. Vote Link #2 - [Click Here](https://minecraft-server-list.com/server/452699/vote/)
+3. Vote Link #3 - [Click Here](https://www.trackyserver.com/server/imperial-nexus-478883)
+
+Enter your minecraft name and press vote to get your rewards.
+
+You can use your vote keys in **_/warp crates_**
 
 **_All rights belong to their respective owners_**
