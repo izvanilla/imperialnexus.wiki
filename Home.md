@@ -13,3 +13,6 @@ What is **Imperial Nexus**?
 
 ### Donation Stores
 * [Click Here](https://inexmc.tebex.io/) for our **Minecraft Server Donation Store**
+
+### Vote Links
+* [Click Here](https://github.com/izvanilla/imperialnexus/wiki/Minecraft#vote-system) to vote for our **Minecraft Server**
