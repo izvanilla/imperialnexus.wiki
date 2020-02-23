@@ -129,6 +129,8 @@ Our server has a voting system which allows you to vote the server for free rewa
 1. Vote Link #1 - [Click Here](https://minecraftservers.org/vote/574062)
 2. Vote Link #2 - [Click Here](https://minecraft-server-list.com/server/452699/vote/)
 3. Vote Link #3 - [Click Here](https://www.trackyserver.com/server/imperial-nexus-478883)
+4. Vote Link #4 - [Click Here](https://minecraft-mp.com/server/245687/vote/)
+5. Vote Link #5 - [Click Here](https://minecraft-server.net/vote/VanillaBar/)
 
 Enter your minecraft name and press vote to get your rewards.
 
